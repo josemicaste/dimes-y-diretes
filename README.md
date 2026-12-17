@@ -1,8 +1,8 @@
-# Dimes y Diretes 1.2
+# Dimes y Diretes 1.3
 IES Francisco Salzillo · Las palabras no tienen edad.
 
-Abre index.html o publica esta carpeta como sitio estático en Netlify. No requiere instalación ni registro.
+Abre index.html o publica esta carpeta como sitio estático. No requiere instalación ni registro.
 
-Pulsa Probar ronda audiovisual para probar únicamente el refrán de Cora. Al responder se reproduce el vídeo de acierto o error; si el navegador bloquea la reproducción automática, pulsa reproducir. Puedes saltar los vídeos. La partida completa conserva 12 preguntas; las otras 11 todavía no tienen vídeos.
+El botón Probar 3 rondas audiovisuales presenta los refranes 001, 002 y 003 en orden. La partida completa conserva las 12 preguntas anteriores y añade dos nuevas (14 en total). Cada acierto suma 100 puntos. Las rondas 002 y 003 tienen vídeo de pregunta y acierto; en caso de error muestran la solución escrita.
 
-Los tres MP4 están incluidos localmente, con subtítulos incorporados y generados mediante IA. Para añadir más rondas, configura video, videoAcierto y videoError en preguntas.js.
+Para actualizar GitHub, extrae el ZIP y sube su contenido a la raíz del repositorio, incluyendo la carpeta videos. Netlify actualizará el sitio automáticamente. Verifica el consentimiento de las personas grabadas antes de publicar.

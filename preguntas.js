@@ -1,6 +1,8 @@
 // Añade los vídeos en la carpeta videos y escribe su ruta en video y videoRespuesta.
 const preguntas = [
 {cat:'refranes',q:'A quien madruga…',op:['Dios le ayuda','El sol le saluda','Nunca le falta trabajo'],ok:0,exp:'Anima a tomar la iniciativa y aprovechar las oportunidades.',video:'videos/refran-001.mp4',ia:true,videoAcierto:'videos/refran-001-acierto.mp4',videoError:'videos/refran-001-error.mp4'},
+{cat:'refranes',q:'Dime con quién andas…',op:['Y te diré quién eres','Y sabrás dónde vas','Y nunca caminarás solo'],ok:0,exp:'Dime con quién andas y te diré quién eres. Las compañías pueden reflejar nuestros hábitos e intereses.',video:'videos/refran-002.mp4',videoAcierto:'videos/refran-002-acierto.mp4'},
+{cat:'refranes',q:'Dios aprieta…',op:['Y nunca perdona','Pero no ahoga','Cuando menos lo esperas'],ok:1,exp:'Dios aprieta, pero no ahoga. Expresa esperanza ante las dificultades.',video:'videos/refran-003.mp4',videoAcierto:'videos/refran-003-acierto.mp4'},
 {cat:'refranes',q:'En casa del herrero…',op:['Martillo de hierro','Cuchillo de palo','Siempre hay fuego'],ok:1,exp:'A veces falta precisamente aquello que alguien sabe hacer mejor.',video:'',videoRespuesta:''},
 {cat:'refranes',q:'Más sabe el diablo por viejo…',op:['Que por listo','Que por sabio','Que por diablo'],ok:2,exp:'Reconoce el valor de la experiencia acumulada.',video:'',videoRespuesta:''},
 {cat:'expresiones',q:'¿Qué significa estar en las nubes?',op:['Estar distraído','Tener frío','Viajar mucho'],ok:0,exp:'Significa estar despistado o pensando en otra cosa.',video:'',videoRespuesta:''},
